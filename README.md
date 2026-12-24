@@ -105,6 +105,4 @@ uses seed `20261019`.
 
 Please follow the terms of the original providers.
 
-## Citation
 
-The paper is not published yet. Citation details will be added here after publication.
