@@ -1,0 +1,16 @@
+# Datasets: download them from the original sources
+data/*.csv
+data/processed/
+
+# Fitted models and checkpoints
+journal_checkpoints/
+saved_models/
+catboost_info/
+*.pkl
+*.joblib
+
+# Python and editor files
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.vscode/
